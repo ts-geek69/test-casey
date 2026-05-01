@@ -1,0 +1,101 @@
+{
+    "webhookEvent": "jira:issue_updated",
+    "issue_event_type_name": "issue_generic",
+    "issue": {
+        "id": "10001",
+        "key": "ABC-123",
+        "self": "https://your-domain.atlassian.net/rest/api/3/issue/10001",
+        "fields": {
+            "summary": "Implement user login with OAuth2",
+            "status": {
+                "name": "In Progress",
+                "id": "3"
+            },
+            "description": {
+                "type": "doc",
+                "version": 1,
+                "content": [
+                    {
+                        "type": "paragraph",
+                        "content": [
+                            {
+                                "type": "text",
+                                "text": "As a user, I want to log in using my Google account via OAuth2 so that I don't need to remember a separate password."
+                            }
+                        ]
+                    },
+                    {
+                        "type": "bulletList",
+                        "content": [
+                            {
+                                "type": "listItem",
+                                "content": [
+                                    {
+                                        "type": "paragraph",
+                                        "content": [
+                                            {
+                                                "type": "text",
+                                                "text": "Support Google OAuth2 provider"
+                                            }
+                                        ]
+                                    }
+                                ]
+                            },
+                            {
+                                "type": "listItem",
+                                "content": [
+                                    {
+                                        "type": "paragraph",
+                                        "content": [
+                                            {
+                                                "type": "text",
+                                                "text": "Redirect to dashboard after successful login"
+                                            }
+                                        ]
+                                    }
+                                ]
+                            },
+                            {
+                                "type": "listItem",
+                                "content": [
+                                    {
+                                        "type": "paragraph",
+                                        "content": [
+                                            {
+                                                "type": "text",
+                                                "text": "Show error message on failed login"
+                                            }
+                                        ]
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            },
+            "reporter": {
+                "accountId": "reporter-account-id-123",
+                "displayName": "Jane Reporter"
+            },
+            "assignee": {
+                "accountId": "assignee-account-id-456",
+                "displayName": "John Developer"
+            },
+            "priority": {
+                "name": "High"
+            },
+            "issuetype": {
+                "name": "Story"
+            }
+        }
+    },
+    "changelog": {
+        "items": [
+            {
+                "field": "status",
+                "fromString": "To Do",
+                "toString": "In Progress"
+            }
+        ]
+    }
+}
